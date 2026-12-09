@@ -10,7 +10,7 @@
   <img src="./assets/slash-divider.svg" width="100%" alt="divider" />
 </p>
 
-###  upstream merged 
+## upstream merged 
 
 <p align="center">
   <a href="https://github.com/pydantic/pydantic-ai/pull/13268"><img src="https://img.shields.io/badge/PydanticAI-%2313268%20merged%20(tool%20args%20validation)-0D1117?style=flat-square&amp;logo=pydantic&amp;logoColor=E92063&amp;labelColor=161B22&amp;color=E92063" alt="pydantic-ai pr 13268" /></a>
